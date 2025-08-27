@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+# keep data folders but ignore files
+data/raw/*
+data/processed/*
+data/external/*
+# allow a placeholder file
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
